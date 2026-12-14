@@ -25,6 +25,16 @@ body .background {
   position: absolute;
 }
 
+/* General Styles */
+.center-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  img {
+    border-radius: 5%;
+  }
+}
+
 /*
  * Override styles for Vimeo Wrap Player
  * See: https://wesleyluyten.com/projects/vimeo-wrap/carousel 
