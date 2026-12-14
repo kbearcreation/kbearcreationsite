@@ -99,12 +99,12 @@ body a:hover {
   display: block;
   top: 0px;
   right: 0px;
-  font-size: 2em;
+  font-size: 2.2em;
   opacity: 0.8;
 }
 
 .cluster h3 {
-  font-size: 2.8em;
+  font-size: 3.0em;
   text-transform: uppercase;
   line-height: 0.9em;
   font-weight: 600;
@@ -114,7 +114,7 @@ body a:hover {
 }
 
 .cluster h4 {
-  font-size: 2.0em;
+  font-size: 2.2em;
   text-transform: uppercase;
   line-height: 0.9em;
   font-weight: 600;
@@ -125,7 +125,7 @@ body a:hover {
 }
 
 .cluster h5 {
-  font-size: 1.6em;
+  font-size: 1.8em;
   /*text-transform: uppercase;*/
   /*line-height: 0.9em;*/
   font-weight: 500;
@@ -138,12 +138,12 @@ body a:hover {
 .cluster p {
   color: #eeeeee;
   line-height: 1.4em;
-  font-size: 0.9em;
+  font-size: 1.2em;
   margin-top: 5px;
 }
 
 .cluster p.porfolio-subtitle {
-  font-size: 1.2em;
+  font-size: 1.6em;
   color: #e95123;
   margin-bottom: 10px;
 }
